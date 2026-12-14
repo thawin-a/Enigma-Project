@@ -21,3 +21,13 @@ The tests include both handout vectors, rotor validation, double-stepping, punct
 ## Scope
 
 The machine uses rotors I, II, and III from left to right, reflector B, and fixed ring settings of A. It uppercases English letters A–Z and discards other characters without stepping. The simulator models the letter transformation and does not implement historical message procedures or a Bombe.
+
+## Phase 2
+
+Run both synthetic classroom cases with `python bombe_starter_simplified.py`.
+See [PHASE2_REPORT.md](PHASE2_REPORT.md) for the settings, results, timing, and limits.
+Run the Phase 2 examples with `python -m doctest bombe_starter_simplified.py`.
+
+The completed Phase 1 code lives in `enigma.py`. The small
+`enigma_starter_simplified.py` module keeps the original public tests and the
+Phase 2 starter imports working.
